@@ -1,0 +1,84 @@
+{
+  "dropzone": {
+    "title": "Drag your images here",
+    "hint": "PNG, JPG or WEBP · formats can be mixed · no limit on count or size",
+    "button": "Select images",
+    "compactTitle": "Drag more images here or",
+    "addMore": "Add more images"
+  },
+  "list": {
+    "heading": "Images",
+    "count_one": "{{count}} image",
+    "count_other": "{{count}} images",
+    "actions": "List actions",
+    "reverse": "Reverse order",
+    "sortByName": "Sort by name",
+    "clearAll": "Clear all"
+  },
+  "card": {
+    "alt": "Image {{position}} of {{total}}: {{name}}",
+    "dimensions": "{{width}} × {{height}} px"
+  },
+  "clear": {
+    "title": "Remove all images?",
+    "description_one": "{{count}} image will be removed from the list. Your original files are not changed.",
+    "description_other": "All {{count}} images will be removed from the list. Your original files are not changed.",
+    "confirm": "Remove all"
+  },
+  "duplicate": "“{{name}}” was already in the list; it was added again.",
+  "announce": {
+    "added_one": "{{count}} image added.",
+    "added_other": "{{count}} images added.",
+    "removed": "{{name}} removed.",
+    "cleared": "All images removed.",
+    "reversed": "Image order reversed.",
+    "sorted": "Images sorted by name.",
+    "moved": "{{name}} is now at position {{position}} of {{total}}.",
+    "generating": "Creating the PDF…",
+    "ready_one": "PDF ready, with {{count}} page.",
+    "ready_other": "PDF ready, with {{count}} pages."
+  },
+  "decodeError": {
+    "title_one": "{{count}} image could not be read",
+    "title_other": "{{count}} images could not be read",
+    "description": "These images are damaged or cannot be opened, so they were removed from the list.",
+    "reason": "damaged or unreadable image"
+  },
+  "generationError": {
+    "title": "The PDF could not be created",
+    "description": "An unexpected error occurred while creating the PDF. Please try again."
+  },
+  "options": {
+    "heading": "Page options",
+    "mode": "Page size",
+    "fit": "Fit to image",
+    "fitHint": "Each page is the same size as its image, without margins.",
+    "fixed": "Fixed size",
+    "fixedHint": "All pages the same size, with the image centered.",
+    "size": "Size",
+    "a4": "A4",
+    "letter": "Letter",
+    "orientation": "Orientation",
+    "portrait": "Portrait",
+    "landscape": "Landscape",
+    "margin": "Margins",
+    "none": "None (0 mm)",
+    "small": "Small (10 mm)",
+    "normal": "Normal (20 mm)",
+    "custom": "Custom",
+    "customLabel": "Custom margin (mm)",
+    "customError": "Enter a value between 0 and 50 mm."
+  },
+  "create": "Create PDF",
+  "createHint": "Add at least one image to create the PDF.",
+  "progress": {
+    "label": "PDF creation progress",
+    "status": "Processing image {{current}} of {{total}}"
+  },
+  "result": {
+    "heading": "Your PDF is ready",
+    "pages_one": "{{count}} page",
+    "pages_other": "{{count}} pages",
+    "back": "Back to list"
+  }
+}

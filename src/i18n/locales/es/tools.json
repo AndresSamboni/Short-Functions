@@ -1,0 +1,26 @@
+{
+  "imagesToPdf": {
+    "title": "Imágenes a PDF",
+    "description": "Convierte imágenes PNG, JPG o WEBP en un único PDF."
+  },
+  "mergePdf": {
+    "title": "Unir PDF",
+    "description": "Combina varios PDF en uno, en el orden que elijas."
+  },
+  "splitPdf": {
+    "title": "Dividir PDF",
+    "description": "Extrae páginas o rangos en archivos separados."
+  },
+  "compressPdf": {
+    "title": "Comprimir PDF",
+    "description": "Reduce el tamaño de tus archivos PDF."
+  },
+  "pdfToImages": {
+    "title": "PDF a imágenes",
+    "description": "Exporta las páginas de un PDF como imágenes."
+  },
+  "organizePages": {
+    "title": "Rotar y reordenar páginas",
+    "description": "Cambia el orden y la orientación de las páginas."
+  }
+}

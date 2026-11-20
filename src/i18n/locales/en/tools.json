@@ -1,0 +1,26 @@
+{
+  "imagesToPdf": {
+    "title": "Images to PDF",
+    "description": "Turn PNG, JPG or WEBP images into a single PDF."
+  },
+  "mergePdf": {
+    "title": "Merge PDFs",
+    "description": "Combine several PDFs into one, in the order you choose."
+  },
+  "splitPdf": {
+    "title": "Split PDF",
+    "description": "Extract pages or ranges into separate files."
+  },
+  "compressPdf": {
+    "title": "Compress PDF",
+    "description": "Reduce the size of your PDF files."
+  },
+  "pdfToImages": {
+    "title": "PDF to images",
+    "description": "Export PDF pages as images."
+  },
+  "organizePages": {
+    "title": "Rotate & reorder pages",
+    "description": "Change the order and orientation of pages."
+  }
+}

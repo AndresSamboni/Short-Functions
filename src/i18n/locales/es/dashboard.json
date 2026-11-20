@@ -1,0 +1,23 @@
+{
+  "hero": {
+    "title": "Tus herramientas de archivos, en un solo lugar",
+    "subtitle": "Convierte, une y organiza tus documentos en segundos.",
+    "privacy": "Todo se procesa en tu computadora: tus archivos nunca salen de ella."
+  },
+  "toolsHeading": "Herramientas",
+  "search": {
+    "label": "Buscar herramientas",
+    "placeholder": "Buscar herramientas…",
+    "clear": "Limpiar búsqueda",
+    "shortcut": "Ctrl K"
+  },
+  "results_one": "{{count}} herramienta encontrada",
+  "results_other": "{{count}} herramientas encontradas",
+  "empty": {
+    "title": "No encontramos herramientas",
+    "description": "Ninguna herramienta coincide con «{{query}}». Prueba con otras palabras.",
+    "clear": "Limpiar búsqueda"
+  },
+  "comingSoon": "Próximamente",
+  "unavailable": "Aún no disponible"
+}

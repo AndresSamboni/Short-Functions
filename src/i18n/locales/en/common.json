@@ -1,0 +1,36 @@
+{
+  "appName": "Short Functions",
+  "titleBar": {
+    "home": "Short Functions: go to home",
+    "minimize": "Minimize",
+    "maximize": "Maximize",
+    "restore": "Restore",
+    "close": "Close",
+    "darkTheme": "Dark theme",
+    "language": "Language: {{current}}. Switch to Spanish",
+    "languageTooltip": "Switch to Spanish",
+    "about": "About Short Functions"
+  },
+  "about": {
+    "title": "Short Functions",
+    "description": "Small tools for your everyday files, gathered in one place.",
+    "version": "Version {{version}}",
+    "privacyTitle": "Your privacy comes first",
+    "privacy": "Every file is processed on your computer. Nothing is sent over the internet.",
+    "close": "Close"
+  },
+  "footer": {
+    "version": "Short Functions v{{version}}"
+  },
+  "notFound": {
+    "title": "Page not found",
+    "description": "The page you are looking for does not exist or is not available yet.",
+    "backHome": "Back to home"
+  },
+  "toolLayout": {
+    "backHome": "Back to home",
+    "breadcrumb": "Breadcrumb",
+    "home": "Home",
+    "loading": "Loading tool…"
+  }
+}

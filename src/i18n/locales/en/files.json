@@ -1,0 +1,63 @@
+{
+  "dropzone": {
+    "active": "Drop the files to add them"
+  },
+  "rejected": {
+    "title_one": "{{count}} file could not be added",
+    "title_other": "{{count}} files could not be added",
+    "item": "{{name}}: {{reason}}",
+    "dismiss": "Dismiss notice",
+    "reasons": {
+      "unsupported": "unsupported format",
+      "empty": "the file is empty"
+    }
+  },
+  "card": {
+    "loading": "Preparing preview…",
+    "moveBefore": "Move before",
+    "moveAfter": "Move after",
+    "remove": "Remove",
+    "moveBeforeLabel": "Move before: {{name}}",
+    "moveAfterLabel": "Move after: {{name}}",
+    "removeLabel": "Remove: {{name}}"
+  },
+  "sortable": {
+    "instructions": "To reorder, press Space or Enter to pick up the item, use the arrow keys to move it and press Space or Enter to drop it. Press Escape to cancel.",
+    "picked": "Picked up {{name}}, at position {{position}} of {{total}}.",
+    "over": "{{name}} is over position {{position}} of {{total}}.",
+    "dropped": "{{name}} dropped at position {{position}} of {{total}}.",
+    "cancelled": "Move cancelled. {{name}} stays at position {{position}} of {{total}}."
+  },
+  "dialog": {
+    "close": "Close",
+    "cancel": "Cancel",
+    "ok": "Got it"
+  },
+  "preview": {
+    "label": "PDF preview",
+    "page": "Page {{page}} of {{total}}",
+    "loading": "Loading preview…",
+    "error": "The PDF preview could not be displayed."
+  },
+  "save": {
+    "fileName": "File name",
+    "hint": "It will be saved with the .pdf extension.",
+    "download": "Download",
+    "saving": "Saving…",
+    "saved": "PDF saved: {{name}}",
+    "errors": {
+      "empty": "Type a name for the file.",
+      "invalid-chars": "The name cannot contain these characters: \\ / : * ? \" < > |",
+      "reserved": "Windows reserves that name. Choose another one.",
+      "too-long": "The name is too long (255 characters maximum)."
+    },
+    "failedTitle": "The PDF could not be saved",
+    "failed": {
+      "permission": "You do not have permission to save in that location. Choose another folder.",
+      "disk-full": "There is not enough space on the disk.",
+      "busy": "The file is open in another application. Close it and try again.",
+      "unknown": "An unexpected error occurred while writing the file. Please try again."
+    }
+  },
+  "toaster": "Notifications"
+}

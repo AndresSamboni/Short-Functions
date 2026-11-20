@@ -1,0 +1,63 @@
+{
+  "dropzone": {
+    "active": "Suelta los archivos para agregarlos"
+  },
+  "rejected": {
+    "title_one": "No se pudo agregar {{count}} archivo",
+    "title_other": "No se pudieron agregar {{count}} archivos",
+    "item": "{{name}}: {{reason}}",
+    "dismiss": "Cerrar aviso",
+    "reasons": {
+      "unsupported": "formato no compatible",
+      "empty": "el archivo está vacío"
+    }
+  },
+  "card": {
+    "loading": "Preparando vista previa…",
+    "moveBefore": "Mover antes",
+    "moveAfter": "Mover después",
+    "remove": "Quitar",
+    "moveBeforeLabel": "Mover antes: {{name}}",
+    "moveAfterLabel": "Mover después: {{name}}",
+    "removeLabel": "Quitar: {{name}}"
+  },
+  "sortable": {
+    "instructions": "Para reordenar, presiona Espacio o Enter para tomar el elemento, usa las flechas para moverlo y presiona Espacio o Enter para soltarlo. Presiona Escape para cancelar.",
+    "picked": "Tomaste {{name}}, en la posición {{position}} de {{total}}.",
+    "over": "{{name}} está sobre la posición {{position}} de {{total}}.",
+    "dropped": "{{name}} quedó en la posición {{position}} de {{total}}.",
+    "cancelled": "Movimiento cancelado. {{name}} sigue en la posición {{position}} de {{total}}."
+  },
+  "dialog": {
+    "close": "Cerrar",
+    "cancel": "Cancelar",
+    "ok": "Entendido"
+  },
+  "preview": {
+    "label": "Vista previa del PDF",
+    "page": "Página {{page}} de {{total}}",
+    "loading": "Cargando vista previa…",
+    "error": "No se pudo mostrar la vista previa del PDF."
+  },
+  "save": {
+    "fileName": "Nombre del archivo",
+    "hint": "Se guardará con la extensión .pdf.",
+    "download": "Descargar",
+    "saving": "Guardando…",
+    "saved": "PDF guardado: {{name}}",
+    "errors": {
+      "empty": "Escribe un nombre para el archivo.",
+      "invalid-chars": "El nombre no puede contener estos caracteres: \\ / : * ? \" < > |",
+      "reserved": "Windows reserva ese nombre. Elige otro.",
+      "too-long": "El nombre es demasiado largo (máximo 255 caracteres)."
+    },
+    "failedTitle": "No se pudo guardar el PDF",
+    "failed": {
+      "permission": "No tienes permiso para guardar en esa ubicación. Elige otra carpeta.",
+      "disk-full": "No hay espacio suficiente en el disco.",
+      "busy": "El archivo está abierto en otra aplicación. Ciérralo e inténtalo de nuevo.",
+      "unknown": "Ocurrió un error inesperado al escribir el archivo. Inténtalo de nuevo."
+    }
+  },
+  "toaster": "Notificaciones"
+}

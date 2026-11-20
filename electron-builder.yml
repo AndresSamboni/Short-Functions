@@ -1,0 +1,27 @@
+appId: com.shortfunctions.app
+productName: Short Functions
+copyright: Copyright © 2026 Short Functions
+directories:
+  output: release
+  buildResources: build
+files:
+  - out/**
+  - package.json
+  # Renderer libraries are bundled by Vite; pdfjs-dist's optional Node canvas is never used.
+  - '!node_modules/@napi-rs/**'
+asar: true
+win:
+  target:
+    - target: nsis
+      arch:
+        - x64
+  icon: build/icon.ico
+nsis:
+  oneClick: false
+  perMachine: false
+  allowToChangeInstallationDirectory: true
+  createDesktopShortcut: true
+  createStartMenuShortcut: true
+  shortcutName: Short Functions
+  artifactName: ${productName} Setup ${version}.${ext}
+publish: null

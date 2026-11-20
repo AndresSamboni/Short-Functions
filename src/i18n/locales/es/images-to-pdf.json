@@ -1,0 +1,84 @@
+{
+  "dropzone": {
+    "title": "Arrastra tus imágenes aquí",
+    "hint": "PNG, JPG o WEBP · puedes mezclar formatos · sin límite de cantidad ni tamaño",
+    "button": "Seleccionar imágenes",
+    "compactTitle": "Arrastra más imágenes aquí o",
+    "addMore": "Agregar más imágenes"
+  },
+  "list": {
+    "heading": "Imágenes",
+    "count_one": "{{count}} imagen",
+    "count_other": "{{count}} imágenes",
+    "actions": "Acciones de la lista",
+    "reverse": "Invertir orden",
+    "sortByName": "Ordenar por nombre",
+    "clearAll": "Limpiar todo"
+  },
+  "card": {
+    "alt": "Imagen {{position}} de {{total}}: {{name}}",
+    "dimensions": "{{width}} × {{height}} px"
+  },
+  "clear": {
+    "title": "¿Quitar todas las imágenes?",
+    "description_one": "Se quitará {{count}} imagen de la lista. Tus archivos originales no se modifican.",
+    "description_other": "Se quitarán las {{count}} imágenes de la lista. Tus archivos originales no se modifican.",
+    "confirm": "Quitar todas"
+  },
+  "duplicate": "«{{name}}» ya estaba en la lista; se agregó de nuevo.",
+  "announce": {
+    "added_one": "Se agregó {{count}} imagen.",
+    "added_other": "Se agregaron {{count}} imágenes.",
+    "removed": "Se quitó {{name}}.",
+    "cleared": "Se quitaron todas las imágenes.",
+    "reversed": "Se invirtió el orden de las imágenes.",
+    "sorted": "Imágenes ordenadas por nombre.",
+    "moved": "{{name}} ahora está en la posición {{position}} de {{total}}.",
+    "generating": "Creando el PDF…",
+    "ready_one": "PDF listo, con {{count}} página.",
+    "ready_other": "PDF listo, con {{count}} páginas."
+  },
+  "decodeError": {
+    "title_one": "No se pudo leer {{count}} imagen",
+    "title_other": "No se pudieron leer {{count}} imágenes",
+    "description": "Estas imágenes están dañadas o no se pueden abrir, así que se quitaron de la lista.",
+    "reason": "imagen dañada o ilegible"
+  },
+  "generationError": {
+    "title": "No se pudo crear el PDF",
+    "description": "Ocurrió un error inesperado al crear el PDF. Inténtalo de nuevo."
+  },
+  "options": {
+    "heading": "Opciones de página",
+    "mode": "Tamaño de página",
+    "fit": "Ajustar a la imagen",
+    "fitHint": "Cada página mide lo mismo que su imagen, sin márgenes.",
+    "fixed": "Tamaño fijo",
+    "fixedHint": "Todas las páginas iguales, con la imagen centrada.",
+    "size": "Tamaño",
+    "a4": "A4",
+    "letter": "Carta",
+    "orientation": "Orientación",
+    "portrait": "Vertical",
+    "landscape": "Horizontal",
+    "margin": "Márgenes",
+    "none": "Ninguno (0 mm)",
+    "small": "Pequeño (10 mm)",
+    "normal": "Normal (20 mm)",
+    "custom": "Personalizado",
+    "customLabel": "Margen personalizado (mm)",
+    "customError": "Escribe un valor entre 0 y 50 mm."
+  },
+  "create": "Crear PDF",
+  "createHint": "Agrega al menos una imagen para crear el PDF.",
+  "progress": {
+    "label": "Progreso de creación del PDF",
+    "status": "Procesando imagen {{current}} de {{total}}"
+  },
+  "result": {
+    "heading": "Tu PDF está listo",
+    "pages_one": "{{count}} página",
+    "pages_other": "{{count}} páginas",
+    "back": "Volver a la lista"
+  }
+}

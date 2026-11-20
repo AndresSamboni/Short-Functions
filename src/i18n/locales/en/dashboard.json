@@ -1,0 +1,23 @@
+{
+  "hero": {
+    "title": "Your file tools, all in one place",
+    "subtitle": "Convert, merge and organize your documents in seconds.",
+    "privacy": "Everything is processed on your computer: your files never leave it."
+  },
+  "toolsHeading": "Tools",
+  "search": {
+    "label": "Search tools",
+    "placeholder": "Search tools…",
+    "clear": "Clear search",
+    "shortcut": "Ctrl K"
+  },
+  "results_one": "{{count}} tool found",
+  "results_other": "{{count}} tools found",
+  "empty": {
+    "title": "No tools found",
+    "description": "No tool matches “{{query}}”. Try different words.",
+    "clear": "Clear search"
+  },
+  "comingSoon": "Coming soon",
+  "unavailable": "Not available yet"
+}
